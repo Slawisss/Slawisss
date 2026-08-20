@@ -1,0 +1,12 @@
+## Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcworkspace/xcuserdata/
+.build/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+## macOS
+.DS_Store
