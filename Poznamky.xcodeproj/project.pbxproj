@@ -33,6 +33,7 @@
 		4F096A0F299739842D2AC63A /* Reminder+Completion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7655036D5C722F49674995BC /* Reminder+Completion.swift */; };
 		BECBC3184DCF93B5BA965349 /* RepeatRuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDC6F2B4EA6DB8868CED36B /* RepeatRuleTests.swift */; };
 		3F0D8F547793BBDB54F72E19 /* ReminderCompletionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A52D6BC2424F0220176C959 /* ReminderCompletionTests.swift */; };
+		5E1B7A90C43D4F268B0D9E37 /* ReminderNotificationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92C6F0D17B8E4A35A1D4603F /* ReminderNotificationTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -74,6 +75,7 @@
 		7655036D5C722F49674995BC /* Reminder+Completion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Reminder+Completion.swift"; sourceTree = "<group>"; };
 		6EDC6F2B4EA6DB8868CED36B /* RepeatRuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepeatRuleTests.swift; sourceTree = "<group>"; };
 		4A52D6BC2424F0220176C959 /* ReminderCompletionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCompletionTests.swift; sourceTree = "<group>"; };
+		92C6F0D17B8E4A35A1D4603F /* ReminderNotificationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderNotificationTests.swift; sourceTree = "<group>"; };
 		5303737BD41E88D4B6318AB9 /* PoznamkyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PoznamkyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -229,6 +231,7 @@
 			children = (
 				6EDC6F2B4EA6DB8868CED36B,
 				4A52D6BC2424F0220176C959,
+				92C6F0D17B8E4A35A1D4603F,
 			);
 			path = PoznamkyTests;
 			sourceTree = "<group>";
@@ -356,6 +359,7 @@
 			files = (
 				BECBC3184DCF93B5BA965349 /* RepeatRuleTests.swift in Sources */,
 				3F0D8F547793BBDB54F72E19 /* ReminderCompletionTests.swift in Sources */,
+				5E1B7A90C43D4F268B0D9E37 /* ReminderNotificationTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

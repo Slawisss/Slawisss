@@ -2,9 +2,14 @@ import SwiftUI
 import SwiftData
 
 /// Sleduje všechny připomínky a po každé změně (uložení, úprava, splnění, smazání) srovná naplánované notifikace.
-private struct ReminderNotificationSync: ViewModifier {
+struct ReminderNotificationSync: ViewModifier {
     @Query private var reminders: [Reminder]
     @Environment(\.scenePhase) private var scenePhase
+    private let sync: @MainActor ([ReminderSnapshot]) async -> Void
+
+    init(sync: @escaping @MainActor ([ReminderSnapshot]) async -> Void) {
+        self.sync = sync
+    }
 
     private var snapshots: [ReminderSnapshot] {
         reminders.map(\.notificationSnapshot)
@@ -17,18 +22,18 @@ private struct ReminderNotificationSync: ViewModifier {
                 // Krátká prodleva, aby se při psaní neplánovalo po každém písmenu.
                 try? await Task.sleep(for: .milliseconds(300))
                 guard !Task.isCancelled else { return }
-                await ReminderNotificationScheduler.shared.sync(snapshots)
+                await sync(snapshots)
             }
             .onChange(of: scenePhase) { _, phase in
                 guard phase != .inactive else { return }
-                Task { await ReminderNotificationScheduler.shared.sync(snapshots) }
+                Task { await sync(snapshots) }
             }
     }
 }
 
 extension View {
     func syncsReminderNotifications() -> some View {
-        modifier(ReminderNotificationSync())
+        modifier(ReminderNotificationSync { await ReminderNotificationScheduler.shared.sync($0) })
     }
 }
 
