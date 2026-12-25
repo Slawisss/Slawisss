@@ -28,14 +28,6 @@ enum Priority: Int, Codable, CaseIterable, Comparable {
     static func < (lhs: Priority, rhs: Priority) -> Bool { lhs.rawValue < rhs.rawValue }
 }
 
-enum RepeatRule: String, Codable, CaseIterable {
-    case none = "Nikdy"
-    case daily = "Denně"
-    case weekly = "Týdně"
-    case monthly = "Měsíčně"
-    case yearly = "Ročně"
-}
-
 @Model
 final class Reminder {
     var id: UUID
@@ -48,6 +40,10 @@ final class Reminder {
     var priorityRaw: Int
     var repeatRuleRaw: String
     var createdAt: Date
+    /// Zamýšlený den v měsíci, když je termín zkrácený na konec kratšího měsíce.
+    var repeatAnchorDay: Int?
+    /// `id` dalšího výskytu, který vznikl splněním této připomínky.
+    var nextOccurrenceID: UUID?
 
     init(title: String, notes: String = "", dueDate: Date? = nil, hasTime: Bool = false, priority: Priority = .none, repeatRule: RepeatRule = .none) {
         self.id = UUID()
@@ -60,6 +56,8 @@ final class Reminder {
         self.priorityRaw = priority.rawValue
         self.repeatRuleRaw = repeatRule.rawValue
         self.createdAt = Date()
+        self.repeatAnchorDay = nil
+        self.nextOccurrenceID = nil
     }
 
     var priority: Priority {

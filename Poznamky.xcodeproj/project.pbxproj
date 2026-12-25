@@ -26,15 +26,29 @@
 		CD8FCD395CBA479AA3090D70 /* IconPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 251F6B8A1F7341A0AAF16548 /* IconPicker.swift */; };
 		D247D3D33EF742BBAEC4BA9A /* PriorityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D45110FB5DB44729C96313A /* PriorityViews.swift */; };
 		638022354FE149B39CC213F8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0942A9E9AAAF4E95A2AEF387 /* Assets.xcassets */; };
+		340126A68579F11C81EF1D25 /* RepeatRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB0C43B187AF70D375A4BA2 /* RepeatRule.swift */; };
+		4F096A0F299739842D2AC63A /* Reminder+Completion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7655036D5C722F49674995BC /* Reminder+Completion.swift */; };
+		BECBC3184DCF93B5BA965349 /* RepeatRuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDC6F2B4EA6DB8868CED36B /* RepeatRuleTests.swift */; };
+		3F0D8F547793BBDB54F72E19 /* ReminderCompletionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A52D6BC2424F0220176C959 /* ReminderCompletionTests.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		222A3EE6AE3AD9E010B54379 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 07EA035A4A7D40EB8259157C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12947C8F9E6B41B4A57ABB28;
+			remoteInfo = Poznamky;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		D83FD8466E7D44E68D31778D /* PoznamkyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoznamkyApp.swift; sourceTree = "<group>"; };
 		A8FFAF5D22624BC3AC09A6D7 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
 		CC5493701D724FE18DEA8FE7 /* Reminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminder.swift; sourceTree = "<group>"; };
 		6F99E4C2CDDE46C8B0EEBB49 /* CalendarEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEvent.swift; sourceTree = "<group>"; };
-		B4EEBE9174464BD6BCAA9121 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Date+Extensions.swift; sourceTree = "<group>"; };
-		FB7CAC6D18C9420B9B715DCC /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Color+Extensions.swift; sourceTree = "<group>"; };
+		B4EEBE9174464BD6BCAA9121 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		FB7CAC6D18C9420B9B715DCC /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
 		5C2950745FC9448C9F155663 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
 		D030D1CA13B84C5CBA19DF44 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
 		26AF16CC11FB4B6FB4D8CBD3 /* NotesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesListView.swift; sourceTree = "<group>"; };
@@ -50,10 +64,22 @@
 		0942A9E9AAAF4E95A2AEF387 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		52A737946DF848588536A000 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		F393F7F0BC74463088046EC3 /* Poznamky.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Poznamky.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BFB0C43B187AF70D375A4BA2 /* RepeatRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepeatRule.swift; sourceTree = "<group>"; };
+		7655036D5C722F49674995BC /* Reminder+Completion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Reminder+Completion.swift"; sourceTree = "<group>"; };
+		6EDC6F2B4EA6DB8868CED36B /* RepeatRuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepeatRuleTests.swift; sourceTree = "<group>"; };
+		4A52D6BC2424F0220176C959 /* ReminderCompletionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderCompletionTests.swift; sourceTree = "<group>"; };
+		5303737BD41E88D4B6318AB9 /* PoznamkyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PoznamkyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		EE1FD5F3DE6E4E7AA7318190 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D0D0806C556558402A53348 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -68,6 +94,8 @@
 			children = (
 				A8FFAF5D22624BC3AC09A6D7,
 				CC5493701D724FE18DEA8FE7,
+				BFB0C43B187AF70D375A4BA2,
+				7655036D5C722F49674995BC,
 				6F99E4C2CDDE46C8B0EEBB49,
 			);
 			path = Models;
@@ -146,7 +174,7 @@
 			children = (
 				52A737946DF848588536A000,
 			);
-			path = Preview Content;
+			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 		2D622E32A7A942BE9F3FA107 /* Poznamky */ = {
@@ -166,6 +194,7 @@
 			isa = PBXGroup;
 			children = (
 				F393F7F0BC74463088046EC3,
+				5303737BD41E88D4B6318AB9,
 			);
 			sourceTree = "<group>";
 		};
@@ -173,8 +202,18 @@
 			isa = PBXGroup;
 			children = (
 				2D622E32A7A942BE9F3FA107,
+				6DB67DDF60015B1265ED645D,
 				201F1571D865408E99766208,
 			);
+			sourceTree = "<group>";
+		};
+		6DB67DDF60015B1265ED645D /* PoznamkyTests */ = {
+			isa = PBXGroup;
+			children = (
+				6EDC6F2B4EA6DB8868CED36B,
+				4A52D6BC2424F0220176C959,
+			);
+			path = PoznamkyTests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -197,6 +236,23 @@
 			productReference = F393F7F0BC74463088046EC3 /* Poznamky.app */;
 			productType = "com.apple.product-type.application";
 		};
+		18F852CAD4A81406354B314F /* PoznamkyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D97CCFDD137E413861C807A8 /* Build configuration list for PBXNativeTarget "PoznamkyTests" */;
+			buildPhases = (
+				68AFA94842E390CAC657D6C3 /* Sources */,
+				5D0D0806C556558402A53348 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CF96352FA9904902BD23344E /* PBXTargetDependency */,
+			);
+			name = PoznamkyTests;
+			productName = PoznamkyTests;
+			productReference = 5303737BD41E88D4B6318AB9 /* PoznamkyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -209,6 +265,10 @@
 				TargetAttributes = {
 					12947C8F9E6B41B4A57ABB28 = {
 						CreatedOnToolsVersion = 15.2;
+					};
+					18F852CAD4A81406354B314F = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 12947C8F9E6B41B4A57ABB28;
 					};
 				};
 			};
@@ -226,6 +286,7 @@
 			projectRoot = "";
 			targets = (
 				12947C8F9E6B41B4A57ABB28 /* Poznamky */,
+				18F852CAD4A81406354B314F /* PoznamkyTests */,
 			);
 		};
 /* End PBXProject section */
@@ -249,6 +310,8 @@
 				3046875388FE45809B58F5B6 /* PoznamkyApp.swift in Sources */,
 				51B011CF585F4B7E94AF47B3 /* Note.swift in Sources */,
 				2D3FCC3FD7DA4E279C8E23D5 /* Reminder.swift in Sources */,
+				340126A68579F11C81EF1D25 /* RepeatRule.swift in Sources */,
+				4F096A0F299739842D2AC63A /* Reminder+Completion.swift in Sources */,
 				FED1FA3877A74EA19093326A /* CalendarEvent.swift in Sources */,
 				29592D19122147869DB175AB /* Date+Extensions.swift in Sources */,
 				3AE9451C765E48EB8A062B70 /* Color+Extensions.swift in Sources */,
@@ -267,7 +330,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		68AFA94842E390CAC657D6C3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BECBC3184DCF93B5BA965349 /* RepeatRuleTests.swift in Sources */,
+				3F0D8F547793BBDB54F72E19 /* ReminderCompletionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CF96352FA9904902BD23344E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12947C8F9E6B41B4A57ABB28 /* Poznamky */;
+			targetProxy = 222A3EE6AE3AD9E010B54379 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		3962A83AADD144D9A2358557 /* Debug */ = {
@@ -449,6 +529,42 @@
 			};
 			name = Release;
 		};
+		3F86F8F1DD5D51A2E8D2F794 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.slawisss.poznamkyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Poznamky.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Poznamky";
+			};
+			name = Debug;
+		};
+		DBD34660894256F3AE61D598 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.slawisss.poznamkyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Poznamky.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Poznamky";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -466,6 +582,15 @@
 			buildConfigurations = (
 				5C42A3BEBCE6481185EB3CD8 /* Debug */,
 				D4ABF6F025624275995A4C39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D97CCFDD137E413861C807A8 /* Build configuration list for PBXNativeTarget "PoznamkyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F86F8F1DD5D51A2E8D2F794 /* Debug */,
+				DBD34660894256F3AE61D598 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
