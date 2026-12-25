@@ -6,7 +6,7 @@ iOS aplikace (SwiftUI + SwiftData) inspirovaná Notion – poznámky s bloky, p�
 
 - **Dnes** – přehled dnešních událostí, připomínek a připnutých poznámek na jednom místě.
 - **Poznámky** – stránky organizované do složek, blokový editor (nadpis, text, odrážka, úkol/checklist, oddělovač), emoji ikony, připínání, fulltextové hledání.
-- **Připomínky** – termín + čas, priorita, opakování (denně/týdně/měsíčně/ročně), řazení do sekcí Po termínu / Dnes / Nadcházející / Bez data / Dokončeno.
+- **Připomínky** – termín + čas, priorita, opakování (denně/týdně/měsíčně/ročně), řazení do sekcí Po termínu / Dnes / Nadcházející / Bez data / Dokončeno. V termínu přijde místní notifikace, u připomínek bez času v 9:00.
 - **Kalendář** – měsíční přehled s barevně odlišenými událostmi a připomínkami, detail dne, vytváření událostí.
 
 ## Požadavky
@@ -29,6 +29,7 @@ Data se ukládají lokálně přes SwiftData (SQLite pod kapotou), žádný úč
 Poznamky/
 ├── PoznamkyApp.swift          # vstupní bod, ModelContainer
 ├── Models/                    # Note, Folder, Reminder, CalendarEvent (SwiftData @Model)
+├── Notifications/             # plánování místních notifikací k připomínkám
 ├── Views/
 │   ├── RootTabView.swift      # hlavní TabView
 │   ├── Today/                 # dashboard "Dnes"

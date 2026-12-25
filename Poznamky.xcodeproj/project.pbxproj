@@ -13,6 +13,9 @@
 		FED1FA3877A74EA19093326A /* CalendarEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F99E4C2CDDE46C8B0EEBB49 /* CalendarEvent.swift */; };
 		29592D19122147869DB175AB /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4EEBE9174464BD6BCAA9121 /* Date+Extensions.swift */; };
 		3AE9451C765E48EB8A062B70 /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB7CAC6D18C9420B9B715DCC /* Color+Extensions.swift */; };
+		E3A95D2F614B4C7B8F20A6D1 /* ReminderNotificationPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B1E4C0A9D3F4E62A5C8D014 /* ReminderNotificationPlan.swift */; };
+		18D6B3E05A9C4F1DA47C2E8B /* ReminderNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C24F8A716E0D4B3995BE7F12 /* ReminderNotificationScheduler.swift */; };
+		A07C41F98E2D4D5EB6931F5A /* ReminderNotificationSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D90E7B32C8A4146B1F36A0C /* ReminderNotificationSync.swift */; };
 		188B14143517471EB464ED48 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C2950745FC9448C9F155663 /* RootTabView.swift */; };
 		EB1758F619D04E50BA579BB8 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D030D1CA13B84C5CBA19DF44 /* TodayView.swift */; };
 		53149EB431184422B221251D /* NotesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26AF16CC11FB4B6FB4D8CBD3 /* NotesListView.swift */; };
@@ -35,6 +38,9 @@
 		6F99E4C2CDDE46C8B0EEBB49 /* CalendarEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEvent.swift; sourceTree = "<group>"; };
 		B4EEBE9174464BD6BCAA9121 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Date+Extensions.swift; sourceTree = "<group>"; };
 		FB7CAC6D18C9420B9B715DCC /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Color+Extensions.swift; sourceTree = "<group>"; };
+		7B1E4C0A9D3F4E62A5C8D014 /* ReminderNotificationPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderNotificationPlan.swift; sourceTree = "<group>"; };
+		C24F8A716E0D4B3995BE7F12 /* ReminderNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderNotificationScheduler.swift; sourceTree = "<group>"; };
+		5D90E7B32C8A4146B1F36A0C /* ReminderNotificationSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderNotificationSync.swift; sourceTree = "<group>"; };
 		5C2950745FC9448C9F155663 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
 		D030D1CA13B84C5CBA19DF44 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
 		26AF16CC11FB4B6FB4D8CBD3 /* NotesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesListView.swift; sourceTree = "<group>"; };
@@ -80,6 +86,16 @@
 				FB7CAC6D18C9420B9B715DCC,
 			);
 			path = Extensions;
+			sourceTree = "<group>";
+		};
+		6A3D0F8C7E524B91BC45E927 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				7B1E4C0A9D3F4E62A5C8D014,
+				C24F8A716E0D4B3995BE7F12,
+				5D90E7B32C8A4146B1F36A0C,
+			);
+			path = Notifications;
 			sourceTree = "<group>";
 		};
 		8F74E565057B427988624C6B /* Today */ = {
@@ -155,6 +171,7 @@
 				D83FD8466E7D44E68D31778D,
 				DA41A2E72C204558B26BFF89,
 				54CC7FB9710A4022A1561C76,
+				6A3D0F8C7E524B91BC45E927,
 				F47A18ABD0DF43C6BD5D2C84,
 				0942A9E9AAAF4E95A2AEF387,
 				45648176BA0B47B193A24973,
@@ -252,6 +269,9 @@
 				FED1FA3877A74EA19093326A /* CalendarEvent.swift in Sources */,
 				29592D19122147869DB175AB /* Date+Extensions.swift in Sources */,
 				3AE9451C765E48EB8A062B70 /* Color+Extensions.swift in Sources */,
+				E3A95D2F614B4C7B8F20A6D1 /* ReminderNotificationPlan.swift in Sources */,
+				18D6B3E05A9C4F1DA47C2E8B /* ReminderNotificationScheduler.swift in Sources */,
+				A07C41F98E2D4D5EB6931F5A /* ReminderNotificationSync.swift in Sources */,
 				188B14143517471EB464ED48 /* RootTabView.swift in Sources */,
 				EB1758F619D04E50BA579BB8 /* TodayView.swift in Sources */,
 				53149EB431184422B221251D /* NotesListView.swift in Sources */,
