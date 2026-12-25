@@ -108,8 +108,7 @@ struct ReminderRow: View {
         HStack(alignment: .top, spacing: 12) {
             Button {
                 withAnimation {
-                    reminder.isCompleted.toggle()
-                    reminder.completedAt = reminder.isCompleted ? Date() : nil
+                    reminder.toggleCompletion()
                 }
             } label: {
                 Image(systemName: reminder.isCompleted ? "checkmark.circle.fill" : "circle")

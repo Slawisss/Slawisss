@@ -23,6 +23,10 @@ iOS aplikace (SwiftUI + SwiftData) inspirovaná Notion – poznámky s bloky, p�
 
 Data se ukládají lokálně přes SwiftData (SQLite pod kapotou), žádný účet ani síť není potřeba.
 
+## Testy
+
+`Cmd+U` v Xcode spustí target `PoznamkyTests` (výpočet dalšího termínu a plnění opakovaných připomínek).
+
 ## Struktura projektu
 
 ```
@@ -38,6 +42,7 @@ Poznamky/
 │   ├── Calendar/              # měsíční kalendář, detail dne, editor událostí
 │   └── Components/            # sdílené UI prvky (výběr ikony, priorita, barvy)
 └── Extensions/                 # Date/Color helpery
+PoznamkyTests/                 # unit testy
 ```
 
 Poznámka: tento projekt byl vytvořen a spravován v prostředí bez macOS/Xcode, takže nebyl ověřen skutečným buildem v Xcode – zdrojové soubory a `project.pbxproj` byly připraveny ručně podle standardní struktury Xcode 15 SwiftUI App šablony. Po otevření v Xcode doporučuji projekt jednou zkompilovat (Cmd+B) pro kontrolu.
