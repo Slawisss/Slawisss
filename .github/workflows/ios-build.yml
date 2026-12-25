@@ -1,0 +1,66 @@
+name: iOS build
+
+on:
+  push:
+    branches: [claude/ios-notes-calendar-app-7j5x8t]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build (iOS Simulator, ${{ matrix.configuration }})
+    runs-on: macos-26
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        configuration: [Debug, Release]
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Show Xcode version and project
+        run: |
+          xcodebuild -version
+          plutil -lint Poznamky.xcodeproj/project.pbxproj
+          xcodebuild -list -project Poznamky.xcodeproj
+
+      - name: Build without code signing
+        run: |
+          xcodebuild build \
+            -project Poznamky.xcodeproj \
+            -scheme Poznamky \
+            -configuration ${{ matrix.configuration }} \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Check that the app bundle exists
+        run: |
+          app="$RUNNER_TEMP/DerivedData/Build/Products/${{ matrix.configuration }}-iphonesimulator/Poznamky.app"
+          test -x "$app/Poznamky"
+          plutil -p "$app/Info.plist"
+
+  test:
+    name: Unit tests (iOS Simulator)
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Run unit tests on an available iPhone simulator
+        run: |
+          udid=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | startswith("iPhone"))][0].udid // empty')
+          test -n "$udid"
+          xcodebuild test \
+            -project Poznamky.xcodeproj \
+            -scheme Poznamky \
+            -destination "platform=iOS Simulator,id=$udid" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO

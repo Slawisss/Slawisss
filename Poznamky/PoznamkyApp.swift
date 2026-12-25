@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import UserNotifications
 
 @main
 struct PoznamkyApp: App {
@@ -19,9 +20,14 @@ struct PoznamkyApp: App {
         }
     }()
 
+    init() {
+        UNUserNotificationCenter.current().delegate = NotificationPresenter.shared
+    }
+
     var body: some Scene {
         WindowGroup {
             RootTabView()
+                .syncsReminderNotifications()
         }
         .modelContainer(sharedModelContainer)
     }

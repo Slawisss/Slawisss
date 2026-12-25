@@ -70,6 +70,14 @@ struct ReminderEditorView: View {
                 .fontWeight(.semibold)
             }
         }
+        .onDisappear(perform: requestNotificationAuthorization)
+    }
+
+    /// O povolení žádáme až po zavření editoru, a jen když má připomínka termín.
+    private func requestNotificationAuthorization() {
+        guard !reminder.isDeleted, reminder.modelContext != nil,
+              reminder.dueDate != nil, !reminder.isCompleted else { return }
+        Task { await ReminderNotificationScheduler.shared.requestAuthorizationIfNeeded() }
     }
 
     private var dueDateBinding: Binding<Date> {
