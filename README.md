@@ -39,4 +39,8 @@ Poznamky/
 └── Extensions/                 # Date/Color helpery
 ```
 
-Poznámka: tento projekt byl vytvořen a spravován v prostředí bez macOS/Xcode, takže nebyl ověřen skutečným buildem v Xcode – zdrojové soubory a `project.pbxproj` byly připraveny ručně podle standardní struktury Xcode 15 SwiftUI App šablony. Po otevření v Xcode doporučuji projekt jednou zkompilovat (Cmd+B) pro kontrolu.
+## Ověření buildu
+
+Workflow [`ios-build.yml`](.github/workflows/ios-build.yml) sestavuje aplikaci při každém pull requestu a po každé změně ve výchozí větvi. Běží na macOS runneru v GitHub Actions, sestavuje pro iOS simulátor bez podepisování, a to v konfiguracích Debug i Release.
+
+Projekt vznikl bez macOS/Xcode a poprvé byl úspěšně sestaven v Xcode 26.6. Starší verze Xcode ověřené nejsou. Workflow kontroluje jen sestavení: aplikaci nespouští a projekt zatím nemá testy.
